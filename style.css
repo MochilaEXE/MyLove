@@ -11,6 +11,8 @@ body{
     justify-content: center;
     align-items: center;
     height: 100vh;
+    width: 100vw;
+    overflow: hidden;
 }
 
 .container{
@@ -21,7 +23,7 @@ body{
     border-radius: 20px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
     text-align: center;
-    min-width: 900px;
+    max-width: 90vw;
     aspect-ratio: 16/9;
     align-content: center;
     position: relative;
